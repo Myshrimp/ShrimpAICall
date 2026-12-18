@@ -1,0 +1,5 @@
+{
+    "name": "AICall.Samples.TwoMarkers",
+    "rootNamespace": "AICallSamples",
+    "references": ["AICall.Runtime"]
+}

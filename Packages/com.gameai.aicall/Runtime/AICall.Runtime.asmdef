@@ -1,0 +1,4 @@
+{
+    "name": "AICall.Runtime",
+    "rootNamespace": "GameAI.Calls"
+}

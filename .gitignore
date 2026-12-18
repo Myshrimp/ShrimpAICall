@@ -1,0 +1,8 @@
+*.tgz
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vs/
+.idea/
+.DS_Store

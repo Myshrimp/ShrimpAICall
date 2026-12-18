@@ -1,0 +1,6 @@
+{
+    "name": "AICall.Editor",
+    "rootNamespace": "GameAI.Calls.Editor",
+    "references": ["AICall.Runtime"],
+    "includePlatforms": ["Editor"]
+}

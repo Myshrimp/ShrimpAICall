@@ -1,0 +1,2 @@
+# 保留来自 Unity 工程的原始换行符
+* -text whitespace=trailing-space,space-before-tab,cr-at-eol

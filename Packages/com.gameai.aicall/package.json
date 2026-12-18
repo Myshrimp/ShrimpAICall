@@ -1,0 +1,17 @@
+{
+  "name": "com.gameai.aicall",
+  "version": "1.0.0",
+  "displayName": "AICall",
+  "description": "通过特性公开场景工具，生成 JSON Schema，并在 Unity 主线程绑定和执行调用。",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "samples": [
+    {
+      "displayName": "Two Markers",
+      "description": "通过 JSON 驱动两个标记，演示嵌套参数、协程、异步返回和对象 ID。",
+      "path": "Samples~/TwoMarkers"
+    }
+  ]
+}

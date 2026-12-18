@@ -1,0 +1,5 @@
+{
+    "name": "AICall.Example",
+    "rootNamespace": "GameAI.Example",
+    "references": ["AICall.Runtime", "UnityEngine.UI"]
+}

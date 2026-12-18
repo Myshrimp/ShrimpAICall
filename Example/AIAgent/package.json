@@ -1,0 +1,11 @@
+{
+  "name": "com.gameai.aicall.example",
+  "version": "1.0.0",
+  "displayName": "AICall Agent Example",
+  "description": "基于 AICall 和本机 Codex 的可选聊天窗口、战斗提醒与编辑器权限面板。",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.gameai.aicall": "1.0.0",
+    "com.unity.ugui": "1.0.0"
+  }
+}
